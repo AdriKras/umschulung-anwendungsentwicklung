@@ -1,4 +1,4 @@
-# LF2: Arbeitsplätze nach Kundenwunsch ausstatten
+
 # LF2: Arbeitsplätze nach Kundenwunsch ausstatten (FIAE-Fokus)
 
 In diesem Lernfeld geht es um die Konzeption, Dimensionierung und kaufmännische Bewertung von IT-Arbeitsplätzen mit besonderem Fokus auf Entwickler-Workstations, Virtualisierungsumgebungen, Betriebssystem-Internals und professionelles Requirements Engineering.
