@@ -1,6 +1,4 @@
-# LF3: Clients in Netzwerke einbinden
-
-Am Ende dieses Lernfelds haben die Auszubildenden weitreichende Fähigkeiten erworben, die über reines Auswendiglernen hinausgehen. Im Fokus stehen die hohen kognitiven Level der Bloomschen Taxonomie:
+# LF3: Clients in Netzwerke 
 
 - **Analysieren (K4):** Die Lernenden können komplexe Netzwerkfehler systematisch anhand des 7-Schichten-OSI-Modells eingrenzen (Bottom-Up-Troubleshooting mittels Ping, Traceroute, Netstat und System-Logs).
 - **Beurteilen (K5):** Die Lernenden können Übertragungsmedien, Netzwerktopologien und WAN-Zugangstechnologien bewerten und für spezifische Unternehmensszenarien (Störquellen, Bandbreitenbedarf, Ausfallsicherheit) die technisch und wirtschaftlich beste Wahl treffen.
@@ -27,4 +25,4 @@ Die Struktur des Lernfelds folgt dem Weg der Daten – vom lokalen PC bis hinaus
   - _Inhalte:_ Client-Routing (Default Gateway), WAN-Zugänge (FTTx, DOCSIS, DS-Lite), NAT (Masquerading) & Zonen-Firewalls im OpenWrt-Emulator, moderne Standortvernetzung (SD-WAN, VPN) und Cloud-Modelle.
  
 
-  - _Meilenstein:_ Die Live-Demo der Firewall-Sandbox und ein Architektur-Konzept zur sicheren Anbindung einer neuen Filiale.
+  
